@@ -1,0 +1,137 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.dontstarve",
+    "restype": "other",
+    "name": "饥荒",
+    "description": "醒来时，你两手空空，脚边只有几棵树苗和一块燧石。先做一把斧头，砍树、割草，顺路拔根胡萝卜。等天色暗下来，在林子外找块空地生火。第一口热乎的晚饭，总算有着落了。\n\n熬过第一夜，麻烦才刚开始。食物会腐坏，火堆会熄灭，入冬后连出门采集都得算好时间。趁天气还暖，造一台科学机器，搭起营地，备好冬帽、热能石和足够的柴。出门时，别忘了给火把留个位置。\n\n经典世界有 9 位可玩角色。试试不同角色的生存本领，带上照明下洞穴，或者穿过麦斯威尔之门，踏上冒险之旅。三个世界存档槽，方便你保留营地，再换一颗种子重新出发。\n\n横握手环，点按目标就能走近互动，按住空地拖动可连续移动。制作时点「追踪」，回到野外也能看见还缺哪些材料。\n\n本体可独立游玩。另有「巨人国拓展包」和「驯牛与牧场拓展包」，可在 AtlasHub 中分别选购。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-336x480-01.png",
+      "media/02-pro-336x480-02.png",
+      "media/03-pro-336x480-03.png",
+      "media/04-pro-336x480-04.png",
+      "media/05-pro-336x480-05.png",
+      "media/06-pro-336x480-06.png",
+      "media/07-pro-336x480-07.png",
+      "media/08-narrow-212x520-01.png",
+      "media/09-narrow-212x520-02.png",
+      "media/10-narrow-212x520-03.png",
+      "media/11-narrow-212x520-04.png",
+      "media/12-narrow-212x520-05.png",
+      "media/13-narrow-212x520-06.png",
+      "media/14-narrow-212x520-07.png",
+      "media/15-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.dontstarve",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    },
+    {
+      "title": "安装教程",
+      "url": "https://www.bilibili.com/video/BV1Br2rzEEqq/",
+      "icon": "play-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布。经典世界包含 9 位角色、夏冬循环、洞穴和冒险模式，支持配方追踪与三个世界存档。可另购巨人国、驯牛与牧场两个独立拓展包。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.dontstarve"
+      }
+    }
+  }
+}
